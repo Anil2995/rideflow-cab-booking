@@ -7,7 +7,7 @@ import { useAppStore } from '@/store/useAppStore';
 import {
     Home, MapPin, Clock, User, Bell,
     Car, DollarSign, Menu, X,
-    HelpCircle, CreditCard, Star, Calendar, MapPinned
+    HelpCircle, CreditCard, Star, Calendar, MapPinned, Tag
 } from 'lucide-react';
 
 const riderNav = [
@@ -16,6 +16,7 @@ const riderNav = [
     { href: '/schedule', label: 'Schedule', icon: Calendar },
     { href: '/history', label: 'History', icon: Clock },
     { href: '/payments', label: 'Payments', icon: CreditCard },
+    { href: '/coupons', label: 'Coupons', icon: Tag },
     { href: '/saved-places', label: 'Places', icon: MapPinned },
     { href: '/profile', label: 'Profile', icon: User },
 ];
